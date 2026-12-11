@@ -69,7 +69,7 @@ const markup = images
   .map(
     ({ preview, original, description }) => `
       <li class="gallery-item">
-        <a class="gallery-link" href="${original}data-description=${description}">
+        <a class="gallery-link" href="${original}" data-description=${description}">
           <img
             class="gallery-image"
             src="${preview}"
